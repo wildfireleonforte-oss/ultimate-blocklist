@@ -4,12 +4,19 @@ Eine zusammengeführte und von Duplikaten bereinigte DNS-Blockliste gegen Werbun
 
 - **Einträge:** 1.693.444 Domains (Subdomains werden mitblockiert)
 - **Format:** Adblock-Syntax (`||domain^`) für AdGuard Home und Pi-hole ab Version 6
-- **Stand:** 31.12.2026 (keine automatische Aktualisierung)
+- **Stand:** 31.12.2026 (wird täglich automatisch aktualisiert)
+
+## Einbinden
+
+```text
+https://raw.githubusercontent.com/wildfireleonforte-oss/ultimate-blocklist/main/Ultimate_Blocklist.txt
+```
 
 ## Hinweise
 
 - Die Liste ist sehr groß und braucht entsprechend viel Arbeitsspeicher.
 - Sie ist streng und kann einzelne Apps oder Webseiten stören. Betroffene Domains bitte im eigenen DNS-Blocker freigeben.
+- Fehltreffer lassen sich über [allowlist.txt](allowlist.txt) dauerhaft ausnehmen.
 - Mutmaßliche Fehltreffer wurden entfernt, weitere sind möglich.
 - IP-Adressen und Regeln mit Platzhaltern aus den Quelllisten sind nicht enthalten.
 - Nutzung ohne Gewähr.
