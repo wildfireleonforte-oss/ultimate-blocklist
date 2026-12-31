@@ -1,7 +1,7 @@
 ! Title: Ultimate Blocklist
 ! Ultimate Blocklist
 ! Description: Merged and deduplicated from 13 DNS blocklists (ads, tracking, malware, phishing, scam, cryptomining)
-! Created: 2026-12-31 15:32 UTC
+! Last updated: 2026-12-31 15:43 UTC
 ! Syntax: Adblock (AdGuard Home, AdGuard, Pi-hole v6)
 ! Number of entries: 1693444
 !
@@ -18,16 +18,20 @@
 !  - Dandelion Sprout's Anti-Malware List: https://github.com/DandelionSprout/adfilt
 !  - NoCoin: https://github.com/hoshsadiq/adblock-nocoin-list
 !
+@@||awin1.com^
 @@||click.appcast.io^
 @@||data.digital.costco.ca^
 @@||data.digital.costco.com^
 @@||data.orders.costco.ca^
 @@||data.promo.timhortons.ca^
 @@||gate.first-id.fr^
+@@||guce.advertising.com^
 @@||netatmo.commander1.com^
 @@||oa.tr.line.me^
 @@||om-ssl.consorsbank.de^
 @@||omniture.walmart.com^
+@@||rd.bizrate.com^
+@@||redir.tradedoubler.com^
 @@||s.bluecore.com^
 @@||swasc.homedepot.com^
 @@||tms.capitalone.com^
@@ -182408,7 +182412,6 @@
 ||anrazom.co.jp.9lqbgh7.cn^
 ||anrazon.co.jp.7q05e9w.cn^
 ||anrazon.szzuosi.cn^
-||anrdoezrs.net^
 ||anrdrehq.shop^
 ||anrdv.com^
 ||anrecim.com^
@@ -1634455,6 +1634458,7 @@
 ||www.analyticdns.org^
 ||www.analytics.icons8.com^
 ||www.anatomytruthfullylicence.com^
+||www.anrdoezrs.net^
 ||www.antaraimedia.com^
 ||www.anybodyproper.com^
 ||www.apcort.com^
