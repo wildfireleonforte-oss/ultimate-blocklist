@@ -85,3 +85,5 @@ graph-fallback.facebook.com
 b-graph-fallback.facebook.com
 web.facebook.com
 connect.facebook.net
+mqtt-mini.facebook.com
+api2.facebook.com
