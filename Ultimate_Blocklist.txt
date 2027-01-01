@@ -1,9 +1,9 @@
 ! Title: Ultimate Blocklist
 ! Ultimate Blocklist
 ! Description: Merged and deduplicated from 13 DNS blocklists (ads, tracking, malware, phishing, scam, cryptomining)
-! Last updated: 2027-01-01 07:35 UTC
+! Last updated: 2027-01-01 07:45 UTC
 ! Syntax: Adblock (AdGuard Home, AdGuard, Pi-hole v6)
-! Number of entries: 1828421
+! Number of entries: 1828419
 !
 ! License: GPL-3.0
 ! Sources (each under its own license):
@@ -203333,7 +203333,6 @@
 ||api2.drricardofonseca.com^
 ||api2.e.kuaishou.com^
 ||api2.einsen-und-nullen.net^
-||api2.facebook.com^
 ||api2.frtg-group.de^
 ||api2.gook.mn^
 ||api2.grapeguru.de^
@@ -1097687,7 +1097686,6 @@
 ||mqtlwv.info^
 ||mqtt-clickstream-prd.gojekapi.com^
 ||mqtt-gw.pushnotifs.com^
-||mqtt-mini.facebook.com^
 ||mqtt-telemetry-prod.esper.cloud^
 ||mqtt.aliyuncs.com^
 ||mqtt.zhihu.com^
