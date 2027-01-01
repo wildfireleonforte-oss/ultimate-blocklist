@@ -57,3 +57,23 @@ event.bblmw.cn
 perf.bblmw.cn
 event.bblmw.cn.a1.initpp.com
 email.shopify-17track.bambulab.com
+# Klaviyo (Links in Newslettern und Shop-Mails)
+a.klaviyo.com
+fast.a.klaviyo.com
+ssc-custom-domains.klaviyo.com
+static-tracking.klaviyo.com
+telemetrics.klaviyo.com
+trk.klaviyo.com
+dct.klaviyodns.com
+klaviyomail.com
+klclick.com
+klclick1.com
+trk.klclick1.com
+ctrk.klclick3.com
+klaviyo-server-side-tracking-gateway.azurewebsites.net
+klclick.dollarshaveclub.com
+trk.klaviyo.justrussel.com
+trk.klaviyo.justrussel.de
+trk.klaviyo.justrussel.fr
+trk.klaviyo.justrussel.nl
+trk.klaviyo.zimmerli.com
