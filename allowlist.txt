@@ -77,3 +77,11 @@ trk.klaviyo.justrussel.de
 trk.klaviyo.justrussel.fr
 trk.klaviyo.justrussel.nl
 trk.klaviyo.zimmerli.com
+# Facebook (App, Kommentare, Login)
+graph.facebook.com
+b-graph.facebook.com
+z-m-graph.facebook.com
+graph-fallback.facebook.com
+b-graph-fallback.facebook.com
+web.facebook.com
+connect.facebook.net
