@@ -1,9 +1,9 @@
 ! Title: Ultimate Blocklist
 ! Ultimate Blocklist
 ! Description: Merged and deduplicated from 13 DNS blocklists (ads, tracking, malware, phishing, scam, cryptomining)
-! Last updated: 2027-01-01 06:48 UTC
+! Last updated: 2027-01-01 07:02 UTC
 ! Syntax: Adblock (AdGuard Home, AdGuard, Pi-hole v6)
-! Number of entries: 1828444
+! Number of entries: 1828428
 !
 ! License: GPL-3.0
 ! Sources (each under its own license):
@@ -91302,7 +91302,6 @@
 ||a.kik.pl^
 ||a.kindpops.com^
 ||a.kini.net^
-||a.klaviyo.com^
 ||a.kleineskraftwerk.de^
 ||a.klico.biz^
 ||a.klico.link^
@@ -458125,7 +458124,6 @@
 ||ctriit.pics^
 ||ctripmax.com^
 ||ctripvpmcjz4d.com^
-||ctrk.klclick3.com^
 ||ctrkd.ilsole24ore.com^
 ||ctrl-msp.app^
 ||ctrl-wallet.to^
@@ -490291,7 +490289,6 @@
 ||dct.kitchenaid.nl^
 ||dct.kitchenaid.pt^
 ||dct.kitchenaid.se^
-||dct.klaviyodns.com^
 ||dct.mango-office.ru^
 ||dct.pics^
 ||dct34.progressives.media^
@@ -908992,8 +908989,6 @@
 ||klavipregio.net^
 ||klavipregio.pro^
 ||klaviyo-login.com^
-||klaviyo-server-side-tracking-gateway.azurewebsites.net^
-||klaviyomail.com^
 ||klaviyookta.com^
 ||klavjn.niawigs.com^
 ||klavlyo.com^
@@ -909039,8 +909034,6 @@
 ||klcevcy3ngug1pb9bv6.cfd^
 ||klcgames.com^
 ||klcidfygqroafcyvd.org^
-||klclick.dollarshaveclub.com^
-||klclick1.com^
 ||klclsakdbssjfqojs.org^
 ||klcmq.cbdmd.com^
 ||klcoautodoprava.sk^
@@ -1509795,7 +1509788,6 @@
 ||ssbw.co.bw^
 ||ssby.com^
 ||ssbzmoy.biz^
-||ssc-custom-domains.klaviyo.com^
 ||ssc-eu.emdrtraininghq.com^
 ||ssc-eu.evergreencertifications.com^
 ||ssc-eu.formazionecontinuainpsicologia.it^
@@ -1533705,7 +1533697,6 @@
 ||static-star.jjshouse.com^
 ||static-swaven.com^
 ||static-tile.com^
-||static-tracking.klaviyo.com^
 ||static-us-img.skywork.ai^
 ||static-web.likeevideo.com^
 ||static-website-environment--presidentpresid.replit.app^
@@ -1586488,7 +1586479,6 @@
 ||telemetric-apis.reolink.com^
 ||telemetric-apis.reolink.com.cdn.cloudflare.net^
 ||telemetric.dk^
-||telemetrics.klaviyo.com^
 ||telemetrie.live^
 ||telemetry-01.adwc.fr33tux.org^
 ||telemetry-1537681405.us-west-2.elb.amazonaws.com^
@@ -1646099,12 +1646089,6 @@
 ||trk.kivy.de^
 ||trk.kizik.com^
 ||trk.kl.blackdiamondequipment.com^
-||trk.klaviyo.com^
-||trk.klaviyo.justrussel.com^
-||trk.klaviyo.justrussel.de^
-||trk.klaviyo.justrussel.fr^
-||trk.klaviyo.justrussel.nl^
-||trk.klaviyo.zimmerli.com^
 ||trk.knitpicks.com^
 ||trk.knix.com^
 ||trk.koenig-baba.dental^
