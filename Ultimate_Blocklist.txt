@@ -1,9 +1,9 @@
 ! Title: Ultimate Blocklist
 ! Ultimate Blocklist
 ! Description: Merged and deduplicated from 13 DNS blocklists (ads, tracking, malware, phishing, scam, cryptomining)
-! Last updated: 2027-01-01 07:02 UTC
+! Last updated: 2027-01-01 07:35 UTC
 ! Syntax: Adblock (AdGuard Home, AdGuard, Pi-hole v6)
-! Number of entries: 1828428
+! Number of entries: 1828421
 !
 ! License: GPL-3.0
 ! Sources (each under its own license):
@@ -260471,8 +260471,6 @@
 ||b-gertande.shop^
 ||b-google.com^
 ||b-google.hl.cn^
-||b-graph-fallback.facebook.com^
-||b-graph.facebook.com^
 ||b-group.trade^
 ||b-h.us^
 ||b-heas.com^
@@ -434897,7 +434895,6 @@
 ||connect.eth-connects.net^
 ||connect.exportarts.io^
 ||connect.facebook.com^
-||connect.facebook.net^
 ||connect.fb.com-ssegcrzihm.visibilitytz.com^
 ||connect.flaschenland.de^
 ||connect.frontier.com^
@@ -726525,12 +726522,10 @@
 ||grapevinevillage.com^
 ||grapewallet.org^
 ||grapgenba.site^
-||graph-fallback.facebook.com^
 ||graph-fallback.instagram.com^
 ||graph-google.biz.id^
 ||graph.accountkit.com^
 ||graph.cooshaira.email^
-||graph.facebook.com^
 ||graph.facebook.com.xray.aswgaming.xyz^
 ||graph.fbpigeon.com^
 ||graph.instagram.com^
@@ -1734222,7 +1734217,6 @@
 ||web.epalovo.com^
 ||web.ereadable.com^
 ||web.euyi.com.cn^
-||web.facebook.com^
 ||web.facebooo.com^
 ||web.fe-vrier.com^
 ||web.fermion.fi^
@@ -1809728,7 +1809722,6 @@
 ||z-library.lc^
 ||z-library.ms^
 ||z-licious.com^
-||z-m-graph.facebook.com^
 ||z-m-h.com^
 ||z-m7kp.fit^
 ||z-mail-webauth.netlify.app^
