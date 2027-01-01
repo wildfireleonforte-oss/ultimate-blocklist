@@ -50,3 +50,10 @@ stun.services.mozilla.com
 support.roku.com
 t.co
 www.wixsite.com
+# Bambu Lab
+event.bblmw.com
+perf.bblmw.com
+event.bblmw.cn
+perf.bblmw.cn
+event.bblmw.cn.a1.initpp.com
+email.shopify-17track.bambulab.com
