@@ -2,9 +2,9 @@
 
 Eine zusammengeführte und von Duplikaten bereinigte DNS-Blockliste gegen Werbung, Tracking, Malware, Phishing, Betrug und Krypto-Mining.
 
-- **Einträge:** 1.693.444 Domains (Subdomains werden mitblockiert)
+- **Einträge:** 1.828.444 Domains (Subdomains werden mitblockiert)
 - **Format:** Adblock-Syntax (`||domain^`) für AdGuard Home und Pi-hole ab Version 6
-- **Stand:** 31.12.2026 (wird täglich automatisch aktualisiert)
+- **Stand:** 01.01.2027 (wird täglich automatisch aktualisiert)
 
 ## Einbinden
 
